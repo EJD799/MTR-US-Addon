@@ -117,7 +117,7 @@
             "name": "NYC Subway Queens Blvd. Viaduct",
             "color": "A6825E",
             "modelResource": "mtrus:rails/nyc_subway_queens_blvd_viaduct.obj",
-            "repeatInterval": 1,
+            "repeatInterval": 15,
             "flipTextureV": true
         },
 		{
@@ -125,7 +125,7 @@
             "name": "NYC Subway Manhattan Valley Viaduct",
             "color": "A6825E",
             "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct.obj",
-            "repeatInterval": 1,
+            "repeatInterval": 15,
             "flipTextureV": true
         }
 	]
