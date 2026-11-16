@@ -97,10 +97,50 @@
             "flipTextureV": true
         },
 		{
+            "id": "nyc_subway_culver_line_viaduct",
+            "name": "NYC Subway Culver Line Viaduct",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_culver_line_viaduct.obj",
+            "repeatInterval": 1,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_culver_line_viaduct_wall2",
+            "name": "NYC Subway Culver Line Viaduct (Wall 2)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_culver_line_viaduct_wall2.obj",
+            "repeatInterval": 1,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_culver_line_viaduct_middle",
+            "name": "NYC Subway Culver Line Viaduct (Middle)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_culver_line_viaduct_middle.obj",
+            "repeatInterval": 1,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_culver_line_viaduct_support",
+            "name": "NYC Subway Culver Line Viaduct Support",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_culver_line_viaduct_support.obj",
+            "repeatInterval": 15,
+            "flipTextureV": true
+        },
+		{
             "id": "nyc_subway_new_park_ave_viaduct",
             "name": "NYC Subway New Park Ave. Viaduct",
             "color": "A6825E",
             "modelResource": "mtrus:rails/nyc_subway_new_park_ave_viaduct.obj",
+            "repeatInterval": 1,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_new_park_ave_viaduct_middle",
+            "name": "NYC Subway New Park Ave. Viaduct (Middle)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_new_park_ave_viaduct_middle.obj",
             "repeatInterval": 1,
             "flipTextureV": true
         },
@@ -121,11 +161,51 @@
             "flipTextureV": true
         },
 		{
-            "id": "nyc_subway_manhattan_valley_viaduct",
-            "name": "NYC Subway Manhattan Valley Viaduct",
+            "id": "nyc_subway_queens_blvd_viaduct_middle",
+            "name": "NYC Subway Queens Blvd. Viaduct (Middle)",
             "color": "A6825E",
-            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct.obj",
+            "modelResource": "mtrus:rails/nyc_subway_queens_blvd_viaduct_middle.obj",
             "repeatInterval": 15,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_manhattan_valley_viaduct_long",
+            "name": "NYC Subway Manhattan Valley Viaduct (Long Section)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_long.obj",
+            "repeatInterval": 20,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_manhattan_valley_viaduct_short",
+            "name": "NYC Subway Manhattan Valley Viaduct (Short Section)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_short.obj",
+            "repeatInterval": 8,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_manhattan_valley_viaduct_long_middle",
+            "name": "NYC Subway Manhattan Valley Viaduct (Long Section, Middle)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_long_middle.obj",
+            "repeatInterval": 20,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_manhattan_valley_viaduct_short_middle",
+            "name": "NYC Subway Manhattan Valley Viaduct (Short Section, Middle)",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_short_middle.obj",
+            "repeatInterval": 8,
+            "flipTextureV": true
+        },
+		{
+            "id": "nyc_subway_rockaway_line_viaduct",
+            "name": "NYC Subway Rockaway Line Viaduct",
+            "color": "A6825E",
+            "modelResource": "mtrus:rails/nyc_subway_rockaway_line_viaduct.obj",
+            "repeatInterval": 8,
             "flipTextureV": true
         }
 	]
