@@ -169,18 +169,10 @@
             "flipTextureV": true
         },
 		{
-            "id": "nyc_subway_manhattan_valley_viaduct_long",
-            "name": "NYC Subway Manhattan Valley Viaduct (Long Section)",
+            "id": "nyc_subway_manhattan_valley_viaduct",
+            "name": "NYC Subway Manhattan Valley Viaduct",
             "color": "A6825E",
-            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_long.obj",
-            "repeatInterval": 20,
-            "flipTextureV": true
-        },
-		{
-            "id": "nyc_subway_manhattan_valley_viaduct_short",
-            "name": "NYC Subway Manhattan Valley Viaduct (Short Section)",
-            "color": "A6825E",
-            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct_short.obj",
+            "modelResource": "mtrus:rails/nyc_subway_manhattan_valley_viaduct.obj",
             "repeatInterval": 10,
             "flipTextureV": true
         },
