@@ -1,0 +1,7 @@
+{
+    "parent": "mtrus:block/nyc_subway_wall_tile_12_13_base",
+    "textures": {
+        "main": "mtrus:block/nyc_subway_wall_tile_13a",
+        "colored": "mtrus:block/nyc_subway_wall_tile_13b"
+    }
+}

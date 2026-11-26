@@ -1,0 +1,8 @@
+{
+    "parent": "block/cube_bottom_top",
+    "textures": {
+        "bottom": "mtrus:block/nyc_subway_wall_tile_19_top",
+        "top": "mtrus:block/nyc_subway_wall_tile_19_top",
+        "side": "mtrus:item/nyc_subway_wall_tile_13"
+    }
+}
