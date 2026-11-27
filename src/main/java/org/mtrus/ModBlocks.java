@@ -405,6 +405,20 @@ public final class ModBlocks {
     public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_7;
     public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_8;
     public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_9;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_10;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_11;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_12;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_13;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_14;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_15;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_16;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_17;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_18;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_19;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_20;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_21;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_22;
+    public static BlockRegistryObject NYC_SUBWAY_WALL_TILE_23;
     public static BlockRegistryObject NYC_SUBWAY_TRACKBED;
     public static BlockRegistryObject NYC_SUBWAY_FLOOR_TILE;
     public static BlockRegistryObject NYC_SUBWAY_FLOOR_TILE_SLAB;
@@ -2595,6 +2609,90 @@ public final class ModBlocks {
 
         NYC_SUBWAY_WALL_TILE_9 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_9"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_10 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_10"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_11 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_11"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_12 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_12"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_13 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_13"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_14 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_14"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_15 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_15"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_16 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_16"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_17 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_17"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_18 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_18"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_19 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_19"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_20 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_20"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_21 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_21"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_22 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_22"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_WALL_TILE_23 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_wall_tile_23"),
                 () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
