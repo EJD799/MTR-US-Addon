@@ -297,6 +297,7 @@ public final class ModBlockEntityTypes {
                 ModBlocks.DC_METRO_MEZZANINE_LIGHT_2::get,
                 ModBlocks.DC_METRO_ENTRANCE_CEILING_1::get,
                 ModBlocks.DC_METRO_ENTRANCE_CEILING_2::get,
+                ModBlocks.DC_METRO_ENTRANCE_CANOPY::get,
                 ModBlocks.DC_METROBUS_WALL_1::get,
                 ModBlocks.DC_METROBUS_WALL_2::get,
                 ModBlocks.DC_METROBUS_WALL_3::get,

@@ -362,6 +362,7 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_MEZZANINE_LIGHT_2;
     public static BlockRegistryObject DC_METRO_ENTRANCE_CEILING_1;
     public static BlockRegistryObject DC_METRO_ENTRANCE_CEILING_2;
+    public static BlockRegistryObject DC_METRO_ENTRANCE_CANOPY;
     public static BlockRegistryObject DC_METROBUS_SIGN;
     public static BlockRegistryObject DC_METROBUS_SIGN_POLE;
     public static BlockRegistryObject DC_METROBUS_BENCH_1;
@@ -2353,6 +2354,12 @@ public final class ModBlocks {
         DC_METRO_ENTRANCE_CEILING_2 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_entrance_ceiling_2"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_entrance_ceiling_2.obj", 0, new double[][]{{0, 0, 8, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ENTRANCE_CANOPY = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_entrance_canopy"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_entrance_canopy.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 
