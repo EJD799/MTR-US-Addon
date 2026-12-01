@@ -1,0 +1,100 @@
+apply plugin: 'net.fabricmc.fabric-loom-remap'
+apply plugin: 'maven-publish'
+
+version = rootProject.mod_version
+group = rootProject.maven_group
+
+base {
+    archivesName = "mtrus-${minecraft_version}"
+}
+
+repositories {
+    maven {
+        url = "https://api.modrinth.com/maven"
+    }
+}
+
+loom {
+    splitEnvironmentSourceSets()
+
+    mods {
+        "mtrus" {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+// Use the root project's source directories.
+sourceSets {
+    main {
+        java.srcDirs = [rootProject.file("src/main/java")]
+        resources.srcDirs = [rootProject.file("src/main/resources")]
+    }
+
+    client {
+        java.srcDirs = [rootProject.file("src/client/java")]
+        resources.srcDirs = [rootProject.file("src/client/resources")]
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+
+    // Fabric API
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+
+    // Minecraft Transit Railway
+    modImplementation "maven.modrinth:minecraft-transit-railway:FABRIC-${mtr_version}+${minecraft_version}"
+
+    // Joban Client Mod
+    modImplementation "maven.modrinth:lQqKCDhg:${jcm_version_id}"
+}
+
+processResources {
+    inputs.property "version", version
+    inputs.property "minecraft_dependency", minecraft_dependency
+
+    filesMatching("fabric.mod.json") {
+        expand(
+            "version": version,
+            "minecraft_dependency": minecraft_dependency
+        )
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+}
+
+java {
+    withSourcesJar()
+
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+jar {
+    def projectName = project.name
+    inputs.property "projectName", projectName
+
+    from(rootProject.file("LICENSE")) {
+        rename { "${it}_${projectName}" }
+    }
+}
+
+// Maven publication
+publishing {
+    publications {
+        create("mavenJava", MavenPublication) {
+            from components.java
+        }
+    }
+
+    repositories {
+        // Add publishing repositories here.
+    }
+}

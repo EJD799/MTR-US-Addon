@@ -4,8 +4,8 @@ import org.mtr.mapping.holder.BlockPos;
 import org.mtr.mapping.holder.BlockState;
 import org.mtr.mapping.holder.World;
 
-// KEEP OLD BLOCK ENTITIES FOR COMPATIBILITY
-public class BlockDCMetroFareGateEntity extends OBJPIDSEntity {
+// Migrate old fare gates to OBJFareGate
+public class BlockDCMetroFareGateEntity extends OBJFareGateEntity {
 
     private boolean migrated = false;
 

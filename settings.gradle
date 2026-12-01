@@ -11,3 +11,34 @@ pluginManagement {
 
 // Should match your modid
 rootProject.name = 'mtrus'
+
+// Supported Minecraft versions
+def supportedVersions = [
+    '1.19.2',
+    '1.19.4',
+    '1.20.1',
+    '1.20.4'
+]
+
+// Read optional buildVersion parameter
+def requestedVersion = gradle.startParameter.projectProperties['buildVersion']
+
+if (requestedVersion != null && !supportedVersions.contains(requestedVersion)) {
+    throw new GradleException(
+        "Unsupported Minecraft version: ${requestedVersion}. " +
+        "Supported versions: ${supportedVersions.join(', ')}"
+    )
+}
+
+// Include either all versions or just the requested version
+def selectedVersions = requestedVersion != null
+    ? [requestedVersion]
+    : supportedVersions
+
+selectedVersions.each { mcVersion ->
+    def projectName = "mc${mcVersion.replace('.', '')}"
+
+    include projectName
+
+    project(":${projectName}").projectDir = file("versions/${mcVersion}")
+}
