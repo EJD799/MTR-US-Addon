@@ -1,0 +1,8 @@
+{
+	"parent": "block/slab",
+	"textures": {
+		"bottom": "mtrus:block/light_concrete",
+		"top": "mtrus:block/light_concrete",
+		"side": "mtrus:block/light_concrete"
+	}
+}

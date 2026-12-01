@@ -86,6 +86,10 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_TILE_SLAB;
     public static BlockRegistryObject DC_METRO_CONCRETE;
     public static BlockRegistryObject DC_METRO_CONCRETE_SLAB;
+    public static BlockRegistryObject DC_METRO_CONCRETE_STAIRS;
+    public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE;
+    public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE_SLAB;
+    public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE_STAIRS;
     public static BlockRegistryObject DC_METRO_TRACK_LIGHT;
     public static BlockRegistryObject DC_METRO_ARCH_A1;
     public static BlockRegistryObject DC_METRO_ARCH_A2;
@@ -363,6 +367,10 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ENTRANCE_CEILING_1;
     public static BlockRegistryObject DC_METRO_ENTRANCE_CEILING_2;
     public static BlockRegistryObject DC_METRO_ENTRANCE_CANOPY;
+    public static BlockRegistryObject DC_METRO_PEDESTRIAN_BRIDGE_1;
+    public static BlockRegistryObject DC_METRO_PEDESTRIAN_BRIDGE_2;
+    public static BlockRegistryObject DC_METRO_PEDESTRIAN_BRIDGE_3;
+    public static BlockRegistryObject DC_METRO_PEDESTRIAN_BRIDGE_4;
     public static BlockRegistryObject DC_METROBUS_SIGN;
     public static BlockRegistryObject DC_METROBUS_SIGN_POLE;
     public static BlockRegistryObject DC_METROBUS_BENCH_1;
@@ -643,6 +651,30 @@ public final class ModBlocks {
         DC_METRO_CONCRETE_SLAB = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_concrete_slab"),
                 () -> new Block(new net.minecraft.world.level.block.SlabBlock(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_concrete_stairs"),
+                () -> new Block(new net.minecraft.world.level.block.StairsBlock(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_LIGHT_CONCRETE = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete"),
+                () -> new Block(new net.minecraft.world.level.block.Block(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_LIGHT_CONCRETE_SLAB = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete_slab"),
+                () -> new Block(new net.minecraft.world.level.block.SlabBlock(createDefaultBlockSettings(false).data)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_LIGHT_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete_stairs"),
+                () -> new Block(new net.minecraft.world.level.block.StairsBlock(createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2360,6 +2392,30 @@ public final class ModBlocks {
         DC_METRO_ENTRANCE_CANOPY = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_entrance_canopy"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_entrance_canopy.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_PEDESTRIAN_BRIDGE_1 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_pedestrian_bridge_1"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_pedestrian_bridge_1.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_PEDESTRIAN_BRIDGE_2 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_pedestrian_bridge_2"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_pedestrian_bridge_2.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_PEDESTRIAN_BRIDGE_3 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_pedestrian_bridge_3"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_pedestrian_bridge_3.obj", 15, new double[][]{{0, 0, 0, 16, 16, 16}}, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_PEDESTRIAN_BRIDGE_4 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_pedestrian_bridge_4"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_pedestrian_bridge_4.obj", 15, new double[][]{{0, 0, 0, 16, 16, 16}}, true)),
                 ModCreativeModeTabs.MAIN
         );
 

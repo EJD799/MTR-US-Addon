@@ -79,26 +79,6 @@ public class MTRUSAddonClient implements ClientModInitializer {
         );
 
         BlockRenderLayerMap.INSTANCE.putBlock(
-                ModBlocks.DC_METRO_FARE_GATE_1_ENTRANCE.get().data,
-                RenderType.cutout()
-        );
-
-        BlockRenderLayerMap.INSTANCE.putBlock(
-                ModBlocks.DC_METRO_FARE_GATE_1_EXIT.get().data,
-                RenderType.cutout()
-        );
-
-        BlockRenderLayerMap.INSTANCE.putBlock(
-                ModBlocks.DC_METRO_FARE_GATE_2_ENTRANCE.get().data,
-                RenderType.cutout()
-        );
-
-        BlockRenderLayerMap.INSTANCE.putBlock(
-                ModBlocks.DC_METRO_FARE_GATE_2_EXIT.get().data,
-                RenderType.cutout()
-        );
-
-        BlockRenderLayerMap.INSTANCE.putBlock(
                 ModBlocks.DC_METRO_PSD_DOOR.get().data,
                 RenderType.cutout()
         );
@@ -352,8 +332,8 @@ public class MTRUSAddonClient implements ClientModInitializer {
     }
 
     public static final int REQUIRED_PACK_VERSION = 1;
-    public static final String REQUIRED_PACK_VERSION_STRING = "v4.3";
-    public static final String REQUIRED_PACK_LINK = "https://modrinth.com/resourcepack/us-pids-pack/version/4.3";
+    public static final String REQUIRED_PACK_VERSION_STRING = "v5.0";
+    public static final String REQUIRED_PACK_LINK = "https://modrinth.com/resourcepack/us-pids-pack/version/5.0";
     public static boolean resourcePackChecked = false;
     public static boolean resourcePackValid = false;
     public static int detectedVersion = -1;

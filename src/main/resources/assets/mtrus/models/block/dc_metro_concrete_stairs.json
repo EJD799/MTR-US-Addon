@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "mtrus:block/concrete",
+    "top": "mtrus:block/concrete",
+    "side": "mtrus:block/concrete",
+    "particle": "mtrus:block/concrete"
+  }
+}

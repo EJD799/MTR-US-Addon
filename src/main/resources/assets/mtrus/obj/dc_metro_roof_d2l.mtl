@@ -4,5 +4,5 @@ map_Kd concrete.png
 newmtl m_64151585-aa30-0801-a122-c8d422e89d15
 map_Kd metal.png
 newmtl m_a1849522-e4a8-ebd1-79e5-cbd047ca8533
-map_Kd gull_i_light.png
+map_Kd warm_white.png
 newmtl none
