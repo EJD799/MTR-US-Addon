@@ -71,6 +71,96 @@ public class MTRUSAddonClient implements ClientModInitializer {
         );
 
         BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT1.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT1_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT1_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT2.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT2_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT2_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT3.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT3_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT3_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT4.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT4_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_LIGHT4_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_BACK.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_BACK_INDENTED.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
+                ModBlocks.PLATFORM_DC_BACK_SLAB.get().data,
+                RenderType.cutout()
+        );
+
+        BlockRenderLayerMap.INSTANCE.putBlock(
                 ModBlocks.DC_METRO_PLATFORM_POLE_LIGHT.get().data,
                 RenderType.cutout()
         );

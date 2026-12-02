@@ -90,6 +90,9 @@ public final class ModBlocks {
     public static BlockRegistryObject PLATFORM_DC_LIGHT4;
     public static BlockRegistryObject PLATFORM_DC_LIGHT4_INDENTED;
     public static BlockRegistryObject PLATFORM_DC_LIGHT4_SLAB;
+    public static BlockRegistryObject PLATFORM_DC_BACK;
+    public static BlockRegistryObject PLATFORM_DC_BACK_INDENTED;
+    public static BlockRegistryObject PLATFORM_DC_BACK_SLAB;
     public static BlockRegistryObject DC_METRO_TILE;
     public static BlockRegistryObject DC_METRO_TILE_SLAB;
     public static BlockRegistryObject DC_METRO_CONCRETE;
@@ -680,6 +683,24 @@ public final class ModBlocks {
         PLATFORM_DC_LIGHT4_SLAB = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light4_slab"),
                 () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), true, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_BACK = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_back"),
+                () -> new Block(new BlockPlatform(createDefaultBlockSettings(false), false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_BACK_INDENTED = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_back_indented"),
+                () -> new Block(new BlockPlatform(createDefaultBlockSettings(false), true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_BACK_SLAB = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_back_slab"),
+                () -> new Block(new BlockPlatformSlab(createDefaultBlockSettings(false))),
                 ModCreativeModeTabs.MAIN
         );
 
