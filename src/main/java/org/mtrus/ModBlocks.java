@@ -98,6 +98,9 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE;
     public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE_SLAB;
     public static BlockRegistryObject DC_METRO_LIGHT_CONCRETE_STAIRS;
+    public static BlockRegistryObject DC_METRO_SILVER_LINE_BRICKS_1;
+    public static BlockRegistryObject DC_METRO_SILVER_LINE_BRICKS_2;
+    public static BlockRegistryObject DC_METRO_SILVER_LINE_BRICKS_3;
     public static BlockRegistryObject DC_METRO_TRACK_LIGHT;
     public static BlockRegistryObject DC_METRO_ARCH_A1;
     public static BlockRegistryObject DC_METRO_ARCH_A2;

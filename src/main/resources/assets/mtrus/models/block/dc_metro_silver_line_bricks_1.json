@@ -1,0 +1,6 @@
+{
+	"parent": "block/cube_all",
+	"textures": {
+		"all": "mtrus:block/dc_metro_silver_line_bricks_1"
+	}
+}

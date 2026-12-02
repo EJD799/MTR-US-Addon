@@ -1,0 +1,8 @@
+{
+    "parent": "block/cube_bottom_top",
+    "textures": {
+        "bottom": "mtrus:block/dc_metro_silver_line_bricks_1",
+        "top": "mtrus:block/dc_metro_silver_line_bricks_1",
+        "side": "mtrus:block/dc_metro_silver_line_bricks_2"
+    }
+}
