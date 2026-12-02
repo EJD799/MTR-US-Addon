@@ -24,6 +24,8 @@ import org.mtrus.render.RenderOBJTicketMachine;
 import org.mtrus.render.RenderOBJBench;
 import org.mtrus.render.RenderOBJSignalLight;
 import org.mtrus.render.RenderOBJPIDS;
+import org.mtrus.render.RenderOBJVerticalPIDS;
+import org.mtrus.render.RenderOBJTripleVerticalPIDS;
 import org.mtrus.render.RenderDCMetroStationNameWall;
 import org.mtrus.render.RenderDCMetroStationNamePole;
 import org.mtrus.render.RenderDCMetroStationNameEntranceCeiling;
@@ -167,6 +169,20 @@ public class MTRUSAddonClient implements ClientModInitializer {
                 ModBlockEntityTypes.OBJ_PIDS,
                 argument -> {
                         return new RenderOBJPIDS(argument);
+                }
+        );
+
+        registryClient.registerBlockEntityRenderer(
+                ModBlockEntityTypes.OBJ_VERTICAL_PIDS,
+                argument -> {
+                        return new RenderOBJVerticalPIDS(argument);
+                }
+        );
+
+        registryClient.registerBlockEntityRenderer(
+                ModBlockEntityTypes.OBJ_TRIPLE_VERTICAL_PIDS,
+                argument -> {
+                        return new RenderOBJTripleVerticalPIDS(argument);
                 }
         );
 

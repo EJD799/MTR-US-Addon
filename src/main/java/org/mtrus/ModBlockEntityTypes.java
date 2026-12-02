@@ -11,6 +11,8 @@ import org.mtrus.block.OBJTicketMachineEntity;
 import org.mtrus.block.OBJBenchEntity;
 import org.mtrus.block.OBJSignalLightEntity;
 import org.mtrus.block.OBJPIDSEntity;
+import org.mtrus.block.OBJVerticalPIDSEntity;
+import org.mtrus.block.OBJTripleVerticalPIDSEntity;
 import org.mtrus.block.BlockDCMetroStationNameWallEntity;
 import org.mtrus.block.BlockDCMetroStationNameEntranceCeilingEntity;
 import org.mtrus.block.BlockDCMetroPSDDoorEntity;
@@ -49,6 +51,8 @@ public final class ModBlockEntityTypes {
     public static BlockEntityTypeRegistryObject<OBJBenchEntity> OBJ_BENCH = null;
     public static BlockEntityTypeRegistryObject<OBJSignalLightEntity> OBJ_SIGNAL_LIGHT = null;
     public static BlockEntityTypeRegistryObject<OBJPIDSEntity> OBJ_PIDS = null;
+    public static BlockEntityTypeRegistryObject<OBJVerticalPIDSEntity> OBJ_VERTICAL_PIDS = null;
+    public static BlockEntityTypeRegistryObject<OBJTripleVerticalPIDSEntity> OBJ_TRIPLE_VERTICAL_PIDS = null;
     public static BlockEntityTypeRegistryObject<BlockDCMetroLEDPIDSEntity> DC_METRO_LED_PIDS = null;
     public static BlockEntityTypeRegistryObject<BlockDCMetroNewLEDPIDSEntity> DC_METRO_NEW_LED_PIDS = null;
     public static BlockEntityTypeRegistryObject<BlockDCMetroLCDPIDSEntity> DC_METRO_LCD_PIDS = null;
@@ -425,6 +429,8 @@ public final class ModBlockEntityTypes {
                 ModBlocks.NYC_SUBWAY_FARE_GATE_7_TWOWAY::get
         );
 
+        // Keep old DC Metro fare gate entity for migration
+
         DC_METRO_FARE_GATE = MTRUSAddon.registry.registerBlockEntityType(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_fare_gate"),
                 BlockDCMetroFareGateEntity::new,
@@ -495,7 +501,23 @@ public final class ModBlockEntityTypes {
                 ModBlocks.NYC_SUBWAY_LED_PIDS::get
         );
 
-        // KEEP OLD PIDS TYPES FOR COMPATIBILITY
+        OBJ_VERTICAL_PIDS = MTRUSAddon.registry.registerBlockEntityType(
+                new Identifier(MTRUSAddon.MOD_ID, "obj_vertical_pids"),
+                (pos, state) -> new OBJVerticalPIDSEntity(pos, state),
+                ModBlocks.DC_METRO_VERTICAL_PIDS_WALL::get,
+                ModBlocks.NYC_SUBWAY_VERTICAL_PIDS_WALL::get,
+                ModBlocks.NYC_SUBWAY_VERTICAL_PIDS_FLOOR::get,
+                ModBlocks.NYC_SUBWAY_VERTICAL_PIDS_FLOOR2::get
+        );
+
+        OBJ_TRIPLE_VERTICAL_PIDS = MTRUSAddon.registry.registerBlockEntityType(
+                new Identifier(MTRUSAddon.MOD_ID, "obj_triple_vertical_pids"),
+                (pos, state) -> new OBJTripleVerticalPIDSEntity(pos, state),
+                ModBlocks.DC_METRO_VERTICAL_PIDS_FLOOR::get,
+                ModBlocks.DC_METRO_VERTICAL_PIDS_FLOOR2::get
+        );
+
+        // Keep old PIDS block entities for migration
 
         DC_METRO_LED_PIDS = MTRUSAddon.registry.registerBlockEntityType(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_led_pids"),

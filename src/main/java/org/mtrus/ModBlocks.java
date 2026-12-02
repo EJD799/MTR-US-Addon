@@ -65,6 +65,8 @@ import org.mtrus.block.OBJTicketMachine;
 import org.mtrus.block.OBJBench;
 import org.mtrus.block.OBJSignalLight;
 import org.mtrus.block.OBJPIDS;
+import org.mtrus.block.OBJVerticalPIDS;
+import org.mtrus.block.OBJTripleVerticalPIDS;
 
 import static org.mtr.mod.Blocks.createDefaultBlockSettings;
 
@@ -322,6 +324,9 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_LCD_PIDS_POLE1;
     public static BlockRegistryObject DC_METRO_LCD_PIDS_POLE2;
     public static BlockRegistryObject DC_METRO_LCD_PIDS_POLE3;
+    public static BlockRegistryObject DC_METRO_VERTICAL_PIDS_WALL;
+    public static BlockRegistryObject DC_METRO_VERTICAL_PIDS_FLOOR;
+    public static BlockRegistryObject DC_METRO_VERTICAL_PIDS_FLOOR2;
     public static BlockRegistryObject DC_METRO_FARE_GATE_1_ENTRANCE;
     public static BlockRegistryObject DC_METRO_FARE_GATE_1_EXIT;
     public static BlockRegistryObject DC_METRO_FARE_GATE_1_TWOWAY;
@@ -554,6 +559,9 @@ public final class ModBlocks {
     public static BlockRegistryObject NYC_SUBWAY_EMERGENCY_EXIT_DOOR;
     public static BlockRegistryObject NYC_SUBWAY_LCD_PIDS;
     public static BlockRegistryObject NYC_SUBWAY_LED_PIDS;
+    public static BlockRegistryObject NYC_SUBWAY_VERTICAL_PIDS_WALL;
+    public static BlockRegistryObject NYC_SUBWAY_VERTICAL_PIDS_FLOOR;
+    public static BlockRegistryObject NYC_SUBWAY_VERTICAL_PIDS_FLOOR2;
 
     public static void registerModBlocks(Registry registry) {
         System.out.println("REGISTERING MTRUS BLOCKS");
@@ -2123,6 +2131,24 @@ public final class ModBlocks {
                 ModCreativeModeTabs.MAIN
         );
 
+        DC_METRO_VERTICAL_PIDS_WALL = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_vertical_pids_wall"),
+                () -> new Block(new OBJVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "wmata_vertical_pids_1", 6, "mtrus:obj/dc_metro_vertical_pids_wall.obj", new double[][]{{0, 0, 0, 16, 16, 4}}, false, new float[]{-0.4375F, -1.4375F, -0.249F, 0, 0, 0}, 82, 164, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_VERTICAL_PIDS_FLOOR = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_vertical_pids_floor"),
+                () -> new Block(new OBJTripleVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "wmata_vertical_pids_1", 6, "mtrus:obj/dc_metro_vertical_pids_floor.obj", new double[][]{{0, 0, 0, 16, 16, 3}}, false, new float[]{-0.4375F, -2.4375F, -0.3115F, 0, 0, 0}, 82, 164, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_VERTICAL_PIDS_FLOOR2 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_vertical_pids_floor2"),
+                () -> new Block(new OBJTripleVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "wmata_vertical_pids_1", 6, "mtrus:obj/dc_metro_vertical_pids_floor2.obj", new double[][]{{0, 0, 6, 16, 16, 4}}, false, new float[]{-0.4375F, -2.4375F, 0.126F, 0, 0, 0}, 82, 164, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
         DC_METRO_FARE_GATE_1_ENTRANCE = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_fare_gate_1_entrance"),
                 () -> new Block(new OBJFareGate("mtrus:obj/dc_metro_fare_gate_1_closed.obj", "mtrus:obj/dc_metro_fare_gate_1_open.obj", "", new double[][]{{0, 0, 0, 3, 16, 16}, {13, 0, 0, 16, 16, 16}}, OBJFareGate.EnumFareGateMode.ENTRANCE, true, ModSoundEvents.DC_METRO_FARE_GATE.get(), ModSoundEvents.DC_METRO_FARE_GATE.get())),
@@ -3523,6 +3549,24 @@ public final class ModBlocks {
         NYC_SUBWAY_LED_PIDS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_led_pids"),
                 () -> new Block(new OBJPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "pids_1a", "nyc_subway_a_div", 2, "mtrus:obj/nyc_subway_led_pids.obj", new double[][]{{1.75, 0, 0, 14.25, 11.75, 16}}, false, new float[]{-0.47F, -0.21F, -0.325F, 12.5F, 0, 0}, 186, 60)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_VERTICAL_PIDS_WALL = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_vertical_pids_wall"),
+                () -> new Block(new OBJVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "nyc_subway_vertical_pids_1", 6, "mtrus:obj/nyc_subway_vertical_pids_wall.obj", new double[][]{{0, 0, 0, 16, 16, 1}}, false, new float[]{-0.4375F, -1.4375F, -0.4365F, 0, 0, 0}, 82, 164, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_VERTICAL_PIDS_FLOOR = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_vertical_pids_floor"),
+                () -> new Block(new OBJTripleVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "nyc_subway_vertical_pids_1", 6, "mtrus:obj/nyc_subway_vertical_pids_floor.obj", new double[][]{{0, 0, 7, 16, 16, 3}}, false, new float[]{-0.4375F, -2.4375F, 0.126F, 0, 0, 0}, 82, 164, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        NYC_SUBWAY_VERTICAL_PIDS_FLOOR2 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "nyc_subway_vertical_pids_floor2"),
+                () -> new Block(new OBJTripleVerticalPIDS(org.mtr.mod.Blocks.createDefaultBlockSettings(false, state -> 8).strength(2.0f).nonOpaque(), "vertical_pids", "nyc_subway_vertical_pids_1", 6, "mtrus:obj/nyc_subway_vertical_pids_floor2.obj", new double[][]{{0, 0, 6, 16, 16, 4}}, false, new float[]{-0.4375F, -2.4375F, 0.126F, 0, 0, 0}, 82, 164, true)),
                 ModCreativeModeTabs.MAIN
         );
     }

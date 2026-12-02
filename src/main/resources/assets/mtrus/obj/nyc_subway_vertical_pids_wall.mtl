@@ -1,0 +1,6 @@
+# Made in Blockbench 5.2.2
+newmtl m_cd60ef3c-b160-31fd-0bcd-ca0b84cbd8b8
+map_Kd gray_metal.png
+newmtl m_675a1c8f-ee3c-2748-344f-a29f1fd334f7
+map_Kd black.png
+newmtl none
