@@ -84,6 +84,12 @@ public final class ModBlocks {
     public static BlockRegistryObject PLATFORM_DC_LIGHT2;
     public static BlockRegistryObject PLATFORM_DC_LIGHT2_INDENTED;
     public static BlockRegistryObject PLATFORM_DC_LIGHT2_SLAB;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT3;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT3_INDENTED;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT3_SLAB;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT4;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT4_INDENTED;
+    public static BlockRegistryObject PLATFORM_DC_LIGHT4_SLAB;
     public static BlockRegistryObject DC_METRO_TILE;
     public static BlockRegistryObject DC_METRO_TILE_SLAB;
     public static BlockRegistryObject DC_METRO_CONCRETE;
@@ -604,37 +610,73 @@ public final class ModBlocks {
 
         PLATFORM_DC_LIGHT1 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light1"),
-                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, false)),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, false, false)),
                 ModCreativeModeTabs.MAIN
         );
 
         PLATFORM_DC_LIGHT1_INDENTED = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light1_indented"),
-                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, false)),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, false, false)),
                 ModCreativeModeTabs.MAIN
         );
 
         PLATFORM_DC_LIGHT1_SLAB = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light1_slab"),
-                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), false)),
+                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), false, false)),
                 ModCreativeModeTabs.MAIN
         );
 
         PLATFORM_DC_LIGHT2 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light2"),
-                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, true)),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, true, false)),
                 ModCreativeModeTabs.MAIN
         );
 
         PLATFORM_DC_LIGHT2_INDENTED = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light2_indented"),
-                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, true)),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, true, false)),
                 ModCreativeModeTabs.MAIN
         );
 
         PLATFORM_DC_LIGHT2_SLAB = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light2_slab"),
-                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), true)),
+                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), true, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT3 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light3"),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, false, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT3_INDENTED = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light3_indented"),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, false, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT3_SLAB = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light3_slab"),
+                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), false, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT4 = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light4"),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), false, true, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT4_INDENTED = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light4_indented"),
+                () -> new Block(new BlockPlatformLight(createDefaultBlockSettings(false), true, true, true)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        PLATFORM_DC_LIGHT4_SLAB = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "platform_dc_light4_slab"),
+                () -> new Block(new BlockPlatformLightSlab(createDefaultBlockSettings(false), true, true)),
                 ModCreativeModeTabs.MAIN
         );
 

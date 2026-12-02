@@ -29,6 +29,12 @@ public class RenderPlatformLight extends BlockEntityRenderer<BlockPlatformLightE
     private static final Identifier LIGHT2 =
             new Identifier(MTRUSAddon.MOD_ID, "textures/block/platform_dc_light2.png");
 
+    private static final Identifier LIGHT3 =
+            new Identifier(MTRUSAddon.MOD_ID, "textures/block/platform_dc_light3.png");
+
+    private static final Identifier LIGHT4 =
+            new Identifier(MTRUSAddon.MOD_ID, "textures/block/platform_dc_light4.png");
+
     @SuppressWarnings("deprecation")
     public RenderPlatformLight(BlockEntityRenderer.Argument dispatcher) {
         super(dispatcher);
@@ -82,7 +88,7 @@ public class RenderPlatformLight extends BlockEntityRenderer<BlockPlatformLightE
         }
 
 
-        if (!flashing) {
+        if (!flashing && !block.isDimByDefault()) {
             return;
         }
 
@@ -96,9 +102,17 @@ public class RenderPlatformLight extends BlockEntityRenderer<BlockPlatformLightE
         final Identifier texture;
 
         if (block instanceof BlockPlatformLight platformLight) {
-            texture = platformLight.isLight2() ? LIGHT2 : LIGHT1;
+            if (flashing) {
+                texture = platformLight.isRed() ? LIGHT2 : LIGHT1;
+            } else {
+                texture = platformLight.isRed() ? LIGHT4 : LIGHT3;
+            }
         } else if (block instanceof BlockPlatformLightSlab platformLightSlab) {
-            texture = platformLightSlab.isLight2() ? LIGHT2 : LIGHT1;
+            if (flashing) {
+                texture = platformLightSlab.isRed() ? LIGHT2 : LIGHT1;
+            } else {
+                texture = platformLightSlab.isRed() ? LIGHT4 : LIGHT3;
+            }
         } else {
             return;
         }

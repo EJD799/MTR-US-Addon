@@ -9,15 +9,21 @@ import org.mtr.mod.block.BlockPlatformSlab;
 
 public class BlockPlatformLightSlab extends BlockPlatformSlab implements BlockWithEntity {
 
-    private final boolean light2;
+    private final boolean isRed;
+    private final boolean isDimByDefault;
 
-    public BlockPlatformLightSlab(BlockSettings blockSettings, boolean light2) {
+    public BlockPlatformLightSlab(BlockSettings blockSettings, boolean isRed, boolean isDimByDefault) {
         super(blockSettings);
-        this.light2 = light2;
+        this.isRed = isRed;
+        this.isDimByDefault = isDimByDefault;
     }
 
-    public boolean isLight2() {
-        return light2;
+    public boolean isRed() {
+        return isRed;
+    }
+
+    public boolean isDimByDefault() {
+        return isDimByDefault;
     }
 
     @Override

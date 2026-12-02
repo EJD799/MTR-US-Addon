@@ -9,15 +9,21 @@ import org.mtr.mod.block.BlockPlatform;
 
 public class BlockPlatformLight extends BlockPlatform implements BlockWithEntity {
 
-    private final boolean light2;
+    private final boolean isRed;
+    private final boolean isDimByDefault;
 
-    public BlockPlatformLight(BlockSettings blockSettings, boolean isIndented, boolean light2) {
+    public BlockPlatformLight(BlockSettings blockSettings, boolean isIndented, boolean isRed, boolean isDimByDefault) {
         super(blockSettings, isIndented);
-        this.light2 = light2;
+        this.isRed = isRed;
+        this.isDimByDefault = isDimByDefault;
     }
 
-    public boolean isLight2() {
-        return light2;
+    public boolean isRed() {
+        return isRed;
+    }
+
+    public boolean isDimByDefault() {
+        return isDimByDefault;
     }
 
     @Override

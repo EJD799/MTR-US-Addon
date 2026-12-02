@@ -82,11 +82,17 @@ public final class ModBlockEntityTypes {
                 new Identifier(MTRUSAddon.MOD_ID, "platform_light"),
                 BlockPlatformLightEntity::new,
                 ModBlocks.PLATFORM_DC_LIGHT1::get,
+                ModBlocks.PLATFORM_DC_LIGHT1_SLAB::get,
                 ModBlocks.PLATFORM_DC_LIGHT1_INDENTED::get,
                 ModBlocks.PLATFORM_DC_LIGHT2::get,
+                ModBlocks.PLATFORM_DC_LIGHT2_SLAB::get,
                 ModBlocks.PLATFORM_DC_LIGHT2_INDENTED::get,
-                ModBlocks.PLATFORM_DC_LIGHT1_SLAB::get,
-                ModBlocks.PLATFORM_DC_LIGHT2_SLAB::get
+                ModBlocks.PLATFORM_DC_LIGHT3::get,
+                ModBlocks.PLATFORM_DC_LIGHT3_SLAB::get,
+                ModBlocks.PLATFORM_DC_LIGHT3_INDENTED::get,
+                ModBlocks.PLATFORM_DC_LIGHT4::get,
+                ModBlocks.PLATFORM_DC_LIGHT4_SLAB::get,
+                ModBlocks.PLATFORM_DC_LIGHT4_INDENTED::get
         );
 
         OBJ_BLOCK = MTRUSAddon.registry.registerBlockEntityType(
