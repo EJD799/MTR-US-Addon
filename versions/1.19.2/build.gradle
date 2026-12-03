@@ -13,7 +13,7 @@ ext {
     mtr_version = '4.0.5'
 
     jcm_version = '2.3.0'
-    jcm_version_id = 'maven.modrinth:lQqKCDhg:MGU2nSpo'
+    jcm_version_id = 'MGU2nSpo'
 }
 
 apply from: rootProject.file('version.gradle')
