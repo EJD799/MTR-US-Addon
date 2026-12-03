@@ -1,3 +1,8 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.17-SNAPSHOT'
+    id 'maven-publish'
+}
+
 ext {
     minecraft_version = '1.20.4'
     minecraft_dependency = '>=1.20.4 <1.20.5'
