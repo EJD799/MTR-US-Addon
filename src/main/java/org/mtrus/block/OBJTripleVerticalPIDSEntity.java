@@ -35,7 +35,6 @@ public class OBJTripleVerticalPIDSEntity extends PIDSBlockEntity {
         return getOBJBlock().getRowCount();
     }
 
-    @Override
     public boolean getIsDoubleSided() {
         return getOBJBlock().getIsDoubleSided();
     }

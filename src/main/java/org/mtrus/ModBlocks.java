@@ -730,7 +730,7 @@ public final class ModBlocks {
 
         DC_METRO_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_CONCRETE.defaultBlockState(), createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -748,7 +748,7 @@ public final class ModBlocks {
 
         DC_METRO_LIGHT_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_LIGHT_CONCRETE.defaultBlockState(), createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 

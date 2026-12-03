@@ -5,6 +5,8 @@ import org.mtr.mapping.mapper.BlockEntityExtension;
 import org.mtr.mod.block.IBlock;
 import com.lx862.jcm.mod.block.base.Vertical3Block;
 import org.mtr.mapping.mapper.BlockWithEntity;
+import com.lx862.jcm.mod.network.gui.PIDSGUIPacket;
+import com.lx862.jcm.mod.registry.Networking;
 
 public class OBJTripleVerticalPIDS extends Vertical3Block implements BlockWithEntity {
     private final String pidsType;
@@ -91,7 +93,7 @@ public class OBJTripleVerticalPIDS extends Vertical3Block implements BlockWithEn
         return rowCount;
     }
 
-    public boolean isDoubleSided() {
+    public boolean getIsDoubleSided() {
         return isDoubleSided;
     }
 }
