@@ -377,6 +377,9 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_TRASH_CAN;
     public static BlockRegistryObject DC_METRO_BENCH_1;
     public static BlockRegistryObject DC_METRO_BENCH_2;
+    public static BlockRegistryObject DC_METRO_BENCH_3A;
+    public static BlockRegistryObject DC_METRO_BENCH_3B;
+    public static BlockRegistryObject DC_METRO_BENCH_3C;
     public static BlockRegistryObject DC_METRO_LED_PIDS;
     public static BlockRegistryObject DC_METRO_LED_PIDS_POLE;
     public static BlockRegistryObject DC_METRO_LED_PIDS_CROSSBAR;
@@ -782,7 +785,7 @@ public final class ModBlocks {
 
         DC_METRO_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_CONCRETE.get().defaultBlockState(), createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_CONCRETE.get().getDefaultState(), createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -800,7 +803,7 @@ public final class ModBlocks {
 
         DC_METRO_LIGHT_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_LIGHT_CONCRETE.get().defaultBlockState(), createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_LIGHT_CONCRETE.get().getDefaultState(), createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2476,6 +2479,24 @@ public final class ModBlocks {
         DC_METRO_BENCH_2 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_bench_2"),
                 () -> new Block(new OBJBench(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_bench_2.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_BENCH_3A = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_bench_3a"),
+                () -> new Block(new OBJBench(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_bench_3a.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_BENCH_3B = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_bench_3b"),
+                () -> new Block(new OBJBench(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_bench_3b.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_BENCH_3C = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_bench_3c"),
+                () -> new Block(new OBJBench(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_bench_3c.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 
