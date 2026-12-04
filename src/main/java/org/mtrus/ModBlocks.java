@@ -300,6 +300,8 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_P8;
     public static BlockRegistryObject DC_METRO_ROOF_P9;
     public static BlockRegistryObject DC_METRO_ROOF_P10;
+    public static BlockRegistryObject DC_METRO_ROOF_P11;
+    public static BlockRegistryObject DC_METRO_ROOF_P12;
     public static BlockRegistryObject DC_METRO_ROOF_P1B;
     public static BlockRegistryObject DC_METRO_ROOF_P2B;
     public static BlockRegistryObject DC_METRO_ROOF_P3B;
@@ -309,6 +311,9 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_P7B;
     public static BlockRegistryObject DC_METRO_ROOF_P8B;
     public static BlockRegistryObject DC_METRO_ROOF_P9B;
+    public static BlockRegistryObject DC_METRO_ROOF_P10B;
+    public static BlockRegistryObject DC_METRO_ROOF_P11B;
+    public static BlockRegistryObject DC_METRO_ROOF_P12B;
     public static BlockRegistryObject DC_METRO_ROOF_P5L;
     public static BlockRegistryObject DC_METRO_ROOF_P9L;
     public static BlockRegistryObject DC_METRO_ROOF_P2S;
@@ -320,6 +325,8 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_P8S;
     public static BlockRegistryObject DC_METRO_ROOF_P9S;
     public static BlockRegistryObject DC_METRO_ROOF_P10S;
+    public static BlockRegistryObject DC_METRO_ROOF_P11S;
+    public static BlockRegistryObject DC_METRO_ROOF_P12S;
     public static BlockRegistryObject DC_METRO_ROOF_P2SB;
     public static BlockRegistryObject DC_METRO_ROOF_P3SB;
     public static BlockRegistryObject DC_METRO_ROOF_P4SB;
@@ -328,6 +335,9 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_P7SB;
     public static BlockRegistryObject DC_METRO_ROOF_P8SB;
     public static BlockRegistryObject DC_METRO_ROOF_P9SB;
+    public static BlockRegistryObject DC_METRO_ROOF_P10SB;
+    public static BlockRegistryObject DC_METRO_ROOF_P11SB;
+    public static BlockRegistryObject DC_METRO_ROOF_P12SB;
     public static BlockRegistryObject DC_METRO_ROOF_P5SL;
     public static BlockRegistryObject DC_METRO_ROOF_P9SL;
     public static BlockRegistryObject DC_METRO_ROOF_P_PILLAR;

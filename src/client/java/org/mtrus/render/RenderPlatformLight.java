@@ -52,6 +52,9 @@ public class RenderPlatformLight extends BlockEntityRenderer<BlockPlatformLightE
 
         final BlockPos pos = entity.getPos2();
 
+        final BlockState state = world.getBlockState(pos);
+        final Object block = state.getBlock().data;
+
         /*
          * Find nearest platform.
          */
@@ -92,12 +95,9 @@ public class RenderPlatformLight extends BlockEntityRenderer<BlockPlatformLightE
             return;
         }
 
-
         /*
          * Pick texture.
          */
-        final BlockState state = world.getBlockState(pos);
-        final Object block = state.getBlock().data;
 
         final Identifier texture;
 
