@@ -336,12 +336,24 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_1;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_2A;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_2B;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_2C;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_2D;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_3A;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_3B;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_3C;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_3D;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_4A;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_4B;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_4C;
     public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_4D;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_5A;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_5B;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_5C;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_5D;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_6A;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_6B;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_6C;
+    public static BlockRegistryObject DC_METRO_ROOF_P_MEZZANINE_6D;
     public static BlockRegistryObject DC_METRO_STATION_NAME_WALL;
     public static BlockRegistryObject DC_METRO_STATION_NAME_WALL_END;
     public static BlockRegistryObject DC_METRO_STATION_NAME_POLE;
@@ -785,7 +797,7 @@ public final class ModBlocks {
 
         DC_METRO_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_CONCRETE.get().getDefaultState(), createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_CONCRETE.get().getDefaultState().data, createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -803,7 +815,7 @@ public final class ModBlocks {
 
         DC_METRO_LIGHT_CONCRETE_STAIRS = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_light_concrete_stairs"),
-                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_LIGHT_CONCRETE.get().getDefaultState(), createDefaultBlockSettings(false).data)),
+                () -> new Block(new net.minecraft.world.level.block.StairBlock(DC_METRO_LIGHT_CONCRETE.get().getDefaultState().data, createDefaultBlockSettings(false).data)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2202,7 +2214,7 @@ public final class ModBlocks {
 
         DC_METRO_ROOF_P_PILLAR = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_pillar"),
-                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_pillar.obj", 0, new double[][]{{4, 0, 4, 8, 16, 8}}, false)),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_pillar.obj", 0, new double[][]{{2, 0, 2, 12, 16, 12}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2236,6 +2248,18 @@ public final class ModBlocks {
                 ModCreativeModeTabs.MAIN
         );
 
+        DC_METRO_ROOF_P_MEZZANINE_2C = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_2c"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_2c.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_2D = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_2d"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_2d.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
         DC_METRO_ROOF_P_MEZZANINE_3A = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_3a"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_3a.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
@@ -2245,6 +2269,18 @@ public final class ModBlocks {
         DC_METRO_ROOF_P_MEZZANINE_3B = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_3b"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_3b.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_3C = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_3c"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_3c.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_3D = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_3d"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_3d.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2269,6 +2305,54 @@ public final class ModBlocks {
         DC_METRO_ROOF_P_MEZZANINE_4D = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_4d"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_4d.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_5A = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_5a"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_5a.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_5B = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_5b"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_5b.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_5C = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_5c"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_5c.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_5D = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_5d"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_5d.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_6A = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_6a"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_6a.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_6B = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_6b"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_6b.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_6C = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_6c"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_6c.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                ModCreativeModeTabs.MAIN
+        );
+
+        DC_METRO_ROOF_P_MEZZANINE_6D = registry.registerBlockWithBlockItem(
+                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p_mezzanine_6d"),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p_mezzanine_6d.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 
