@@ -290,7 +290,6 @@ public final class ModBlocks {
     public static BlockRegistryObject DC_METRO_ROOF_O15;
     public static BlockRegistryObject DC_METRO_ROOF_O_PILLAR;
     public static BlockRegistryObject DC_METRO_ROOF_O_PILLAR_2;
-    public static BlockRegistryObject DC_METRO_ROOF_P1;
     public static BlockRegistryObject DC_METRO_ROOF_P2;
     public static BlockRegistryObject DC_METRO_ROOF_P3;
     public static BlockRegistryObject DC_METRO_ROOF_P4;
@@ -1979,12 +1978,6 @@ public final class ModBlocks {
         DC_METRO_ROOF_O_PILLAR_2 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_o_pillar_2"),
                 () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_o_pillar_2.obj", 0, new double[][]{{2, 0, 2, 14, 16, 14}}, false)),
-                ModCreativeModeTabs.MAIN
-        );
-
-        DC_METRO_ROOF_P1 = registry.registerBlockWithBlockItem(
-                new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p1"),
-                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p1.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
                 ModCreativeModeTabs.MAIN
         );
 

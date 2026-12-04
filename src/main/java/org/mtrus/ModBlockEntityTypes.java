@@ -269,7 +269,6 @@ public final class ModBlockEntityTypes {
                 ModBlocks.DC_METRO_ROOF_O15::get,
                 ModBlocks.DC_METRO_ROOF_O_PILLAR::get,
                 ModBlocks.DC_METRO_ROOF_O_PILLAR_2::get,
-                ModBlocks.DC_METRO_ROOF_P1::get,
                 ModBlocks.DC_METRO_ROOF_P2::get,
                 ModBlocks.DC_METRO_ROOF_P3::get,
                 ModBlocks.DC_METRO_ROOF_P4::get,
