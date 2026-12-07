@@ -360,6 +360,7 @@ public final class ModBlockEntityTypes {
                 ModBlocks.DC_METRO_SIGNAL_LIGHT_3R::get,
                 ModBlocks.DC_METRO_SIGNAL_LIGHT_3W::get,
                 ModBlocks.DC_METRO_MEZZANINE_1::get,
+                ModBlocks.DC_METRO_MEZZANINE_1L::get,
                 ModBlocks.DC_METRO_MEZZANINE_2A::get,
                 ModBlocks.DC_METRO_MEZZANINE_2B::get,
                 ModBlocks.DC_METRO_MEZZANINE_2C::get,
