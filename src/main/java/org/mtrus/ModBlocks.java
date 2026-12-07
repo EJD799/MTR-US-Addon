@@ -2086,7 +2086,7 @@ public final class ModBlocks {
 
         DC_METRO_ROOF_P14 = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p14"),
-                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14.obj", 15, new double[][]{{0, 0, 0, 16, 16, 16}}, true)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2248,7 +2248,7 @@ public final class ModBlocks {
 
         DC_METRO_ROOF_P14S = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p14s"),
-                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14s.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14s.obj", 15, new double[][]{{0, 0, 0, 16, 16, 16}}, true)),
                 ModCreativeModeTabs.MAIN
         );
 
@@ -2404,7 +2404,7 @@ public final class ModBlocks {
 
         DC_METRO_ROOF_P14SF = registry.registerBlockWithBlockItem(
                 new Identifier(MTRUSAddon.MOD_ID, "dc_metro_roof_p14sf"),
-                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14sf.obj", 0, new double[][]{{0, 0, 0, 16, 16, 16}}, false)),
+                () -> new Block(new OBJBlock(createDefaultBlockSettings(false).nonOpaque(), "mtrus:obj/dc_metro_roof_p14sf.obj", 15, new double[][]{{0, 0, 0, 16, 16, 16}}, true)),
                 ModCreativeModeTabs.MAIN
         );
 
