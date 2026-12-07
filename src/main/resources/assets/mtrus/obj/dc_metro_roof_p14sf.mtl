@@ -1,0 +1,6 @@
+# Made in Blockbench 5.2.4
+newmtl m_a98deb92-a313-5bb4-3bde-5182ffddeafe
+map_Kd light_metal.png
+newmtl m_d308cf2e-db32-3581-baf8-58efbf818cf4
+map_Kd dc_metro_modern_roof.png
+newmtl none
