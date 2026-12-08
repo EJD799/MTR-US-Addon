@@ -1,0 +1,6 @@
+# Made in Blockbench 5.2.4
+newmtl m_8c6451e1-9144-5dc9-cc93-459aea862035
+map_Kd metal.png
+newmtl m_522fb605-5ad7-6331-1d87-757f4a99e1be
+map_Kd light_metal.png
+newmtl none
