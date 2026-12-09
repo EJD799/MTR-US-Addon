@@ -683,6 +683,21 @@
   "block.mtrus.nyc_subway_entrance_2_roof_4": "NYC Subway Entrance (Style 2) Roof (Corner)",
   "block.mtrus.nyc_subway_entrance_2_roof_5": "NYC Subway Entrance (Style 2) Roof (Corner, Flipped)",
   "block.mtrus.nyc_subway_entrance_2_sign": "NYC Subway Entrance (Style 2) Sign",
+    "block.mtrus.nyc_subway_roof_a1": "NYC Subway Elevated Roof (Old, Part 1)",
+    "block.mtrus.nyc_subway_roof_a2": "NYC Subway Elevated Roof (Old, Part 2)",
+    "block.mtrus.nyc_subway_roof_a3": "NYC Subway Elevated Roof (Old, Part 3)",
+    "block.mtrus.nyc_subway_roof_a4": "NYC Subway Elevated Roof (Old, Part 4)",
+    "block.mtrus.nyc_subway_roof_a5": "NYC Subway Elevated Roof (Old, Part 5)",
+    "block.mtrus.nyc_subway_roof_a1b": "NYC Subway Elevated Roof (Old, Part 1, with Beam)",
+    "block.mtrus.nyc_subway_roof_a2b": "NYC Subway Elevated Roof (Old, Part 2, with Beam)",
+    "block.mtrus.nyc_subway_roof_a3b": "NYC Subway Elevated Roof (Old, Part 3, with Beam)",
+    "block.mtrus.nyc_subway_roof_a4b": "NYC Subway Elevated Roof (Old, Part 4, with Beam)",
+    "block.mtrus.nyc_subway_roof_a5b": "NYC Subway Elevated Roof (Old, Part 5, with Beam)",
+    "block.mtrus.nyc_subway_roof_a_wall_1": "NYC Subway Elevated Wall (Old)",
+    "block.mtrus.nyc_subway_roof_a_wall_2": "NYC Subway Elevated Wall (Old, with Window)",
+    "block.mtrus.nyc_subway_roof_a_wall_3": "NYC Subway Elevated Wall (Old, with Open Top)",
+    "block.mtrus.nyc_subway_roof_a_wall_4": "NYC Subway Elevated Wall (Old, with Open Top and Window)",
+    "block.mtrus.nyc_subway_roof_a_wall_5": "NYC Subway Elevated Wall (Old, with Beam)",
 
   "itemGroup.mtrus.main": "MTR US Addon"
 }

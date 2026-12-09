@@ -502,7 +502,22 @@ public final class ModBlockEntityTypes {
                 ModBlocks.NYC_SUBWAY_ENTRANCE_2_ROOF_4::get,
                 ModBlocks.NYC_SUBWAY_ENTRANCE_2_ROOF_5::get,
                 ModBlocks.NYC_SUBWAY_TICKETING_AREA_FENCE_1::get,
-                ModBlocks.NYC_SUBWAY_TICKETING_AREA_FENCE_2::get
+                ModBlocks.NYC_SUBWAY_TICKETING_AREA_FENCE_2::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A1::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A2::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A3::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A4::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A5::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A1B::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A2B::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A3B::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A4B::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A5B::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A_WALL_1::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A_WALL_2::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A_WALL_3::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A_WALL_4::get,
+                ModBlocks.NYC_SUBWAY_ROOF_A_WALL_5::get
         );
 
         OBJ_DOUBLE_VERTICAL_BLOCK = MTRUSAddon.registry.registerBlockEntityType(
